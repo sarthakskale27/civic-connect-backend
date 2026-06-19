@@ -1,0 +1,16 @@
+{
+  "name": "smart-civic-connect-backend",
+  "version": "1.0.0",
+  "description": "Simple backend for Smart Civic Connect",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  }
+}
